@@ -1,2 +1,2 @@
-**### Capstone Project**
-**### Dogwalker**
+### Capstone Project
+### Dogwalker
